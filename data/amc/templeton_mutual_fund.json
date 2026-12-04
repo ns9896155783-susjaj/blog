@@ -2,12 +2,12 @@
   "meta": {
     "amc": "Templeton Mutual Fund",
     "total_schemes": 1,
-    "last_updated": "2026-12-04 10:26"
+    "last_updated": "2026-12-04 10:29"
   },
   "schemes": {
     "templeton-india-value-fund-g": {
       "name": "Templeton India Value Fund(G)",
-      "ns_score": 4.79,
+      "ns_score": 4.42,
       "stars": "??",
       "amc_list": null,
       "invest_online_link": "https://app.niveshsansar.com/transact?amount=1000&exc=b&sch=FTIGF-GR&type=purchase",
@@ -15,20 +15,20 @@
       "category": "EQ-VAL",
       "rupeevestrating": 4,
       "aum_in_rs_cr_": 1778.5,
-      "expenseratio_": 2.24,
+      "expenseratio_": 2.25,
       "fund_type": "Open Ended",
       "inception_date": "2003-09-04T18:30:00.000Z",
       "benchmark_index": "NIFTY 500 - TRI",
-      "nav": 715.91,
+      "nav": 709,
       "52_weekhigh_nav_": 749.7,
       "52_weeklow_nav_": 640.74,
-      "return_1_mo": 10.83,
-      "return_3_mo": 4.26,
-      "return_6_mo": 4.37,
-      "return_1_yr": -2.31,
-      "return_2_yrs": 0.33,
-      "return_3_yrs": 8.92,
-      "return_5_yrs": 12.94,
+      "return_1_mo": 8.18,
+      "return_3_mo": 3.78,
+      "return_6_mo": 3.47,
+      "return_1_yr": -2.87,
+      "return_2_yrs": -0.33,
+      "return_3_yrs": 8.28,
+      "return_5_yrs": 12.21,
       "return_10_yrs": 13.32,
       "pe_ratio": 15.52,
       "pb_ratio": 2.05,
@@ -46,7 +46,7 @@
       "sharpe": 0.07,
       "sortino": 0.13,
       "beta": 0.91,
-      "standard_deviation": 13.65,
+      "standard_deviation": 13.69,
       "classification": "Equity : Value / Contra",
       "exit_load_remarks": "1% on or before 1Y"
     }
