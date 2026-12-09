@@ -2,7 +2,7 @@
   "meta": {
     "amc": "Arudha MutualFund",
     "total_schemes": 2,
-    "last_updated": "2026-12-08 11:26"
+    "last_updated": "2026-12-09 11:21"
   },
   "schemes": {
     "arudha-equity-long-short-fund-reg-g": {
@@ -22,9 +22,9 @@
       "nav": 10.64,
       "52_weekhigh_nav_": 10.67,
       "52_weeklow_nav_": 9.82,
-      "return_1_mo": 3.79,
-      "return_3_mo": 1.41,
-      "return_6_mo": 5.88,
+      "return_1_mo": 2.55,
+      "return_3_mo": 2.17,
+      "return_6_mo": 6.29,
       "return_1_yr": null,
       "return_2_yrs": null,
       "return_3_yrs": null,
@@ -64,12 +64,12 @@
       "fund_type": "Open Ended",
       "inception_date": "2026-01-27T18:30:00.000Z",
       "benchmark_index": "CRISIL Hybrid 85+15 - Conservative Index",
-      "nav": 10.47,
+      "nav": 10.46,
       "52_weekhigh_nav_": 10.47,
       "52_weeklow_nav_": 10,
-      "return_1_mo": 0.3,
-      "return_3_mo": 0.79,
-      "return_6_mo": 2.9,
+      "return_1_mo": 0.34,
+      "return_3_mo": 0.87,
+      "return_6_mo": 2.93,
       "return_1_yr": null,
       "return_2_yrs": null,
       "return_3_yrs": null,
